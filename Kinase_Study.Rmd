@@ -1,0 +1,47 @@
+---
+title: "Kinase Study"
+author: "Ben Rubin"
+date: "2025-12-04"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## R Markdown
+
+```{r}
+library(depmap)
+```
+
+```{r}
+dmfiles()
+```
+
+```{r}
+my_dmsets = DepMapDataset(24667905)
+```
+
+```{r}
+depmap_achilles()
+```
+
+```{r}
+copynumber = depmap_copyNumber()
+```
+```{r}
+mutations = depmap_mutationCalls()
+```
+
+```{r}
+sample_info = depmap_metadata()
+```
+```{r}
+expression = depmap_TPM()
+```
+
+```{r}
+
+```
+
